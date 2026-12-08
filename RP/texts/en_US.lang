@@ -1,3 +1,7 @@
 tile.dorios:dummy_block.name=Dummy
 item.spawn_egg.entity.dorios:dummy.name=Spawn Dummy
 entity.dorios:dummy.name=Dummy
+item.dorios:dummy_settings.name=§eTraining Dummy Settings
+ui.dorios:dummy_settings.damage_decimals=Damage Decimal Places
+ui.dorios:dummy_settings.damage_decimals.tooltip=Sets the precision of floating damage numbers for every dummy in this world.
+tile.dorios:dummy_settings.tooltip=§r§7Interact to open the settings menu.\n§r§o§9@Training Dummy

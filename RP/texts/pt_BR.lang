@@ -1,0 +1,7 @@
+tile.dorios:dummy_block.name=Boneco de Treino
+item.spawn_egg.entity.dorios:dummy.name=Invocar Boneco de Treino
+entity.dorios:dummy.name=Boneco de Treino
+item.dorios:dummy_settings.name=§eConfigurações do Training Dummy
+ui.dorios:dummy_settings.damage_decimals=Casas Decimais do Dano
+ui.dorios:dummy_settings.damage_decimals.tooltip=Define a precisão dos números de dano flutuantes de todos os bonecos deste mundo.
+tile.dorios:dummy_settings.tooltip=§r§7Interaja para abrir o menu de configurações.\n§r§o§9@Training Dummy

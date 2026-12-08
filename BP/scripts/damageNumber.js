@@ -1,4 +1,5 @@
 import { world, system } from "@minecraft/server";
+import { getDamageDecimals } from "./settings.js";
 
 const DUMMY_TYPE_ID = "dorios:dummy";
 const DPS_WINDOW_TICKS = 20;
@@ -85,6 +86,7 @@ function summonDamage(entity, damage) {
     else if (damage >= 8) baseColor = "\u00A76";
     else if (damage >= 4) baseColor = "\u00A7e";
 
+    const damageText = damage.toFixed(getDamageDecimals());
     let ticks = 0;
 
     const interval = system.runInterval(() => {
@@ -97,7 +99,7 @@ function summonDamage(entity, damage) {
         if (ticks > 12) fadeColor = "\u00A77";
         if (ticks > 16) fadeColor = "\u00A78";
 
-        dmgEntity.nameTag = `${fadeColor}${damage}:heart:`;
+        dmgEntity.nameTag = `${fadeColor}${damageText}:heart:`;
 
         dmgEntity.applyImpulse({
             x: (Math.random() - 0.5) * 0.003,
